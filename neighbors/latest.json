@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generatedAt": "2026-12-04T06:26:21+09:00",
+ "generatedAt": "2026-12-04T19:59:16+09:00",
  "criteria": "최근 30일 안에 후기 말투 글이 검색 상위에 노출된 블로그 · 정보형 제목 위주·이미 추천한 곳 제외",
  "note": "방문자 수·댓글 열림 여부는 알 수 없어요. 열어서 직접 확인해 주세요.",
  "queried": [
@@ -21,171 +21,141 @@
   "컨텐츠 리뷰: 애니 추천 후기"
  ],
  "failedQueries": 0,
- "pool": 458,
+ "pool": 468,
  "items": [
   {
-   "id": "diet_min_",
-   "name": "diet_min_바프도전",
-   "url": "https://blog.naver.com/diet_min_",
+   "id": "dhalduddlek12",
+   "name": "나답게 사는 이야기",
+   "url": "https://blog.naver.com/dhalduddlek12",
    "cats": [
-    "다이어트 식단",
-    "제품 리뷰"
+    "다이어트 식단"
    ],
-   "recent_posts": 3,
-   "why": "검색 상위(10위 안) 2회 · 후기 말투 글 1개 · 최근 글 12-03",
+   "recent_posts": 5,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 3개 · 최근 글 12-03",
    "latest": [
     {
-     "title": "팩당 1,030원에 샀는데 맛은 1황, 벌키니 닭가슴살·닭안심 60팩 내돈....",
+     "title": "바인허브 다이어트환 슬림이펙터 치팅온 버닝온 내돈내산 후기 [-15k....",
      "date": "2026-12-03",
-     "url": "https://blog.naver.com/diet_min_/224502885752"
+     "url": "https://blog.naver.com/dhalduddlek12/224502613143"
     },
     {
-     "title": "수비드림(더수비드림) 두부 닭가슴살 스테이크 3종 내돈내산 후기 | ....",
-     "date": "2026-11-26",
-     "url": "https://blog.naver.com/diet_min_/224493597509"
-    }
-   ]
-  },
-  {
-   "id": "dusl0222",
-   "name": "..♥",
-   "url": "https://blog.naver.com/dusl0222",
-   "cats": [
-    "컨텐츠 리뷰"
-   ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-23",
-   "latest": [
-    {
-     "title": "『드라마』 2026년 11월 드라마 신작 판도, 지상파 속편과 OTT 스릴러 ....",
-     "date": "2026-11-23",
-     "url": "https://blog.naver.com/dusl0222/224485905197"
-    }
-   ]
-  },
-  {
-   "id": "daoom_daily",
-   "name": "My Daily Life ღ",
-   "url": "https://blog.naver.com/daoom_daily",
-   "cats": [
-    "제품 리뷰"
-   ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-03",
-   "latest": [
-    {
-     "title": "예찬원 탄단지 크런치 닭가슴살 추천 내돈내산 정착 후기",
-     "date": "2026-12-03",
-     "url": "https://blog.naver.com/daoom_daily/224502141920"
-    }
-   ]
-  },
-  {
-   "id": "smallbasket_",
-   "name": "freesoso",
-   "url": "https://blog.naver.com/smallbasket_",
-   "cats": [
-    "제품 리뷰"
-   ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-03",
-   "latest": [
-    {
-     "title": "임당 산모 간식 추천! 왓더파머스 제로 옥수수 콘칩 혈당 내돈내산 ....",
-     "date": "2026-12-03",
-     "url": "https://blog.naver.com/smallbasket_/224502165317"
-    }
-   ]
-  },
-  {
-   "id": "goodeat0820",
-   "name": "나를 기억하는 공간",
-   "url": "https://blog.naver.com/goodeat0820",
-   "cats": [
-    "맛집"
-   ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-26",
-   "latest": [
-    {
-     "title": "포항 쌀국수 맛집 <까몬> 솔직후기",
-     "date": "2026-11-26",
-     "url": "https://blog.naver.com/goodeat0820/224492577921"
-    }
-   ]
-  },
-  {
-   "id": "themilkyway1120",
-   "name": "남들 하는거 다하고픈 일상",
-   "url": "https://blog.naver.com/themilkyway1120",
-   "cats": [
-    "맛집"
-   ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-01",
-   "latest": [
-    {
-     "title": "[서현] 쌀국수 분당 맛집 포하임 다녀왔어요~",
+     "title": "웰릿 알클리버 다이어트? 내돈내산 찐후기 (제대로 효과보는 꿀팁까....",
      "date": "2026-12-01",
-     "url": "https://blog.naver.com/themilkyway1120/224499806967"
+     "url": "https://blog.naver.com/dhalduddlek12/224499693827"
     }
    ]
   },
   {
-   "id": "bokchi8",
-   "name": "다이어트 건강노트",
-   "url": "https://blog.naver.com/bokchi8",
+   "id": "wooki_hyunni",
+   "name": "놀아보자 우기혀니",
+   "url": "https://blog.naver.com/wooki_hyunni",
    "cats": [
-    "다이어트 식단"
+    "맛집"
    ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-23",
+   "recent_posts": 2,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 2개 · 최근 글 11-27",
    "latest": [
     {
-     "title": "지방태움정 직접 사먹어보고 남기는 내돈내산 후기",
+     "title": "안양 소곱창 맛집 안양황소곱창 내돈내산 다녀온 후기",
+     "date": "2026-11-27",
+     "url": "https://blog.naver.com/wooki_hyunni/224490953560"
+    },
+    {
+     "title": "범계 곱창전골 맛집 호랑이굴 퇴근길에 다녀온 내돈내산 후기",
      "date": "2026-11-23",
-     "url": "https://blog.naver.com/bokchi8/224487637828"
+     "url": "https://blog.naver.com/wooki_hyunni/224486889594"
     }
    ]
   },
   {
-   "id": "namamiiya96",
-   "name": "단해의 정보집",
-   "url": "https://blog.naver.com/namamiiya96",
+   "id": "nyj8701",
+   "name": "Cherish_you",
+   "url": "https://blog.naver.com/nyj8701",
    "cats": [
-    "다이어트 식단"
+    "제품 리뷰"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-02",
+   "latest": [
+    {
+     "title": "다이어트 초코과자 간식추천 제로 초콜릿칩 쿠키 내돈내산",
+     "date": "2026-12-02",
+     "url": "https://blog.naver.com/nyj8701/224501357976"
+    }
+   ]
+  },
+  {
+   "id": "o_newnew",
+   "name": "Life's Little Moments",
+   "url": "https://blog.naver.com/o_newnew",
+   "cats": [
+    "맛집"
    ],
    "recent_posts": 1,
    "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-22",
    "latest": [
     {
-     "title": "버터리즘 카카오버터 후기, 저탄고지·카니보어 식단에 활용하기 좋....",
+     "title": "잠실 쌀국수 추천 포텐 다녀온 후기",
      "date": "2026-11-22",
-     "url": "https://blog.naver.com/namamiiya96/224485143325"
+     "url": "https://blog.naver.com/o_newnew/224487555885"
     }
    ]
   },
   {
-   "id": "jnamarch",
-   "name": "리얼한 아카이브마켓의 노트",
-   "url": "https://blog.naver.com/jnamarch",
+   "id": "more_yoon",
+   "name": "MORE YOON",
+   "url": "https://blog.naver.com/more_yoon",
    "cats": [
-    "다이어트 식단"
+    "카페"
    ],
    "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-19",
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-01",
    "latest": [
     {
-     "title": "단백미 저속노화 단백질쌀 내돈내산 재구매 솔직한 후기",
-     "date": "2026-11-19",
-     "url": "https://blog.naver.com/jnamarch/224483838644"
+     "title": "[회현/남대문]스카프리오로 핫한 남대문시장 투어(ft.맛집/카페/상점....",
+     "date": "2026-12-01",
+     "url": "https://blog.naver.com/more_yoon/224499857029"
     }
    ]
   },
   {
-   "id": "seonyolife",
-   "name": "마이서뇨의 데일리 아카이브",
-   "url": "https://blog.naver.com/seonyolife",
+   "id": "chez_mui",
+   "name": "OLO님의블로그",
+   "url": "https://blog.naver.com/chez_mui",
+   "cats": [
+    "제품 리뷰"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-29",
+   "latest": [
+    {
+     "title": "다이어트 닭가슴살 추천｜한끼통살 닭가슴살볼 내돈내산 후기",
+     "date": "2026-11-29",
+     "url": "https://blog.naver.com/chez_mui/224497043396"
+    }
+   ]
+  },
+  {
+   "id": "grooming_r_y",
+   "name": "그루밍하듯 블로그 하기",
+   "url": "https://blog.naver.com/grooming_r_y",
+   "cats": [
+    "제품 리뷰"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-02",
+   "latest": [
+    {
+     "title": "초기 이유식 준비물 추천｜직접 써본 이유식 조리도구·보관용기 솔....",
+     "date": "2026-12-02",
+     "url": "https://blog.naver.com/grooming_r_y/224501563121"
+    }
+   ]
+  },
+  {
+   "id": "mohum23",
+   "name": "나비+나무=좐+앤+솜뭉치",
+   "url": "https://blog.naver.com/mohum23",
    "cats": [
     "맛집"
    ],
@@ -193,43 +163,77 @@
    "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-30",
    "latest": [
     {
-     "title": "수원 호매실 금곡동 한식뷔페 밥향기한식부페 다녀온 후기",
+     "title": "용인 처인구 맛집 뷔페, 양지면 맛집 주북리 대동한식뷔페&도시락 ....",
      "date": "2026-11-30",
-     "url": "https://blog.naver.com/seonyolife/224495056616"
+     "url": "https://blog.naver.com/mohum23/224498541804"
     }
    ]
   },
   {
-   "id": "segyungeee",
-   "name": "바쁘다바빠현대사회",
-   "url": "https://blog.naver.com/segyungeee",
+   "id": "lim12eun",
+   "name": "돼지런한 먹로그",
+   "url": "https://blog.naver.com/lim12eun",
    "cats": [
-    "컨텐츠 리뷰"
+    "제품 리뷰"
    ],
    "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-01",
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-02",
    "latest": [
     {
-     "title": "[내돈내산] 4인 가족 아이랑 제주 한달살기 숙소 추천｜리브애니웨....",
-     "date": "2026-12-01",
-     "url": "https://blog.naver.com/segyungeee/224499195003"
+     "title": "성수동905 저당 닭가슴살 꿔바로우 내돈내산 후기 | 다이어트 유지어....",
+     "date": "2026-12-02",
+     "url": "https://blog.naver.com/lim12eun/224501243666"
     }
    ]
   },
   {
-   "id": "lilxlil",
-   "name": "보람하다",
-   "url": "https://blog.naver.com/lilxlil",
+   "id": "applemangomom",
+   "name": "망고애미",
+   "url": "https://blog.naver.com/applemangomom",
+   "cats": [
+    "다이어트 식단"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-04",
+   "latest": [
+    {
+     "title": "클렌즈주스 내돈내산, 지중해 5일 클렌즈 솔직 후기",
+     "date": "2026-12-04",
+     "url": "https://blog.naver.com/applemangomom/224503913844"
+    }
+   ]
+  },
+  {
+   "id": "berryouan",
+   "name": "베리탐구생활",
+   "url": "https://blog.naver.com/berryouan",
    "cats": [
     "맛집"
    ],
    "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-27",
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-04",
    "latest": [
     {
-     "title": "청주 한식뷔페 미원면 꽃피는산골, 가성비 만족",
-     "date": "2026-11-27",
-     "url": "https://blog.naver.com/lilxlil/224494605334"
+     "title": "의왕 쌀국수 맛집 '포림' 다녀왔어요｜의왕역 근처 베트남 음식점 (....",
+     "date": "2026-12-04",
+     "url": "https://blog.naver.com/berryouan/224504242823"
+    }
+   ]
+  },
+  {
+   "id": "lsh890922",
+   "name": "상순's ESC (Eating, Shopping, Cafe + @)",
+   "url": "https://blog.naver.com/lsh890922",
+   "cats": [
+    "맛집"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-28",
+   "latest": [
+    {
+     "title": "'벽돌곱창' 대전 소곱창 맛집, 빵지순례 코스로 추천하는 곱창 맛집 ....",
+     "date": "2026-11-28",
+     "url": "https://blog.naver.com/lsh890922/224495560873"
     }
    ]
   }
