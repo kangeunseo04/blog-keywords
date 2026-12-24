@@ -1,239 +1,234 @@
 {
- "date": "2026-12-23",
- "generatedAt": "2026-12-23T11:03:43+09:00",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T11:21:04+09:00",
  "criteria": "최근 30일 안에 후기 말투 글이 검색 상위에 노출된 블로그 · 정보형 제목 위주·이미 추천한 곳 제외",
  "note": "방문자 수·댓글 열림 여부는 알 수 없어요. 열어서 직접 확인해 주세요.",
  "queried": [
-  "다이어트 식단: 다이어트 김밥 내돈내산 후기",
-  "다이어트 식단: 고구마 다이어트 내돈내산 후기",
-  "다이어트 식단: 다이어트 한끼 내돈내산 후기",
-  "카페: 컴포즈 신메뉴 다녀왔어요",
-  "카페: 카페 데이트 다녀왔어요",
-  "카페: 소금빵 맛집 다녀왔어요",
-  "맛집: 혼밥 맛집 다녀왔어요",
-  "맛집: 냉면 맛집 다녀왔어요",
-  "맛집: 돈까스 맛집 다녀왔어요",
-  "제품 리뷰: 로봇청소기 내돈내산 후기",
-  "제품 리뷰: 다이소 신상 내돈내산 후기",
-  "제품 리뷰: 올리브영 세일 내돈내산 후기",
-  "컨텐츠 리뷰: 웹툰 추천 후기",
-  "컨텐츠 리뷰: 흑백요리사 후기",
-  "컨텐츠 리뷰: 넷플릭스 드라마 후기"
+  "다이어트 식단: 저속노화 식단 내돈내산 후기",
+  "다이어트 식단: 단백질 식단 내돈내산 후기",
+  "다이어트 식단: 다이어트 저녁 내돈내산 후기",
+  "카페: 카페 투어 다녀왔어요",
+  "카페: 이디야 신메뉴 다녀왔어요",
+  "카페: 빽다방 신메뉴 다녀왔어요",
+  "맛집: 쌀국수 맛집 다녀왔어요",
+  "맛집: 곱창 맛집 다녀왔어요",
+  "맛집: 한식 뷔페 다녀왔어요",
+  "제품 리뷰: 제로 과자 내돈내산 후기",
+  "제품 리뷰: 닭가슴살 추천 내돈내산 후기",
+  "제품 리뷰: 블렌더 추천 내돈내산 후기",
+  "컨텐츠 리뷰: 이번주 개봉 영화 후기",
+  "컨텐츠 리뷰: OTT 신작 후기",
+  "컨텐츠 리뷰: 애니 추천 후기"
  ],
  "failedQueries": 0,
- "pool": 394,
+ "pool": 399,
  "items": [
   {
-   "id": "hyeonii20",
-   "name": "On The Go :",
-   "url": "https://blog.naver.com/hyeonii20",
-   "cats": [
-    "다이어트 식단"
-   ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-18",
-   "latest": [
-    {
-     "title": "[부천/상동 맛집] 속이 꽉 찬 다이어트 김밥 ‘식물원김밥’ 내돈내....",
-     "date": "2026-12-18",
-     "url": "https://blog.naver.com/hyeonii20/224521559065"
-    }
-   ]
-  },
-  {
-   "id": "lilkimlife",
-   "name": "eic",
-   "url": "https://blog.naver.com/lilkimlife",
+   "id": "lifepedia365",
+   "name": "그 세계에 머물다",
+   "url": "https://blog.naver.com/lifepedia365",
    "cats": [
     "컨텐츠 리뷰"
    ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-11",
+   "recent_posts": 2,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 2개 · 최근 글 12-22",
    "latest": [
     {
-     "title": "흑백요리사 도량 서촌 훠궈 룸 예약 6인 회식 후기",
-     "date": "2026-12-11",
-     "url": "https://blog.naver.com/lilkimlife/224512736961"
-    }
-   ]
-  },
-  {
-   "id": "justinmi_",
-   "name": "justinmi_님의 블로그",
-   "url": "https://blog.naver.com/justinmi_",
-   "cats": [
-    "컨텐츠 리뷰"
-   ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-12",
-   "latest": [
+     "title": "스포츠애니추천 메이저 후기｜야구보다 가족애에 울었다! 6기 보는 ....",
+     "date": "2026-12-22",
+     "url": "https://blog.naver.com/lifepedia365/224526431373"
+    },
     {
-     "title": "제주 갓포아키 | 흑백요리사2 배재훈 셰프, 메종 글래드 제주 일식당....",
-     "date": "2026-12-12",
-     "url": "https://blog.naver.com/justinmi_/224513193264"
-    }
-   ]
-  },
-  {
-   "id": "0mmmu",
-   "name": "긍정긍정열매",
-   "url": "https://blog.naver.com/0mmmu",
-   "cats": [
-    "다이어트 식단"
-   ],
-   "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-19",
-   "latest": [
-    {
-     "title": "풀무원 한끼 연두부 오리엔탈 유자소스 6개입 내돈내산 후기, 다이....",
+     "title": "아오아시 애니 추천｜24화 축구 성장물 후기, 2기·원작 완결까지",
      "date": "2026-12-19",
-     "url": "https://blog.naver.com/0mmmu/224522786238"
+     "url": "https://blog.naver.com/lifepedia365/224522575374"
     }
    ]
   },
   {
-   "id": "nunu8129",
-   "name": "누누댁 육아 리빙 맛집 이야기",
-   "url": "https://blog.naver.com/nunu8129",
+   "id": "tnwjd3473",
+   "name": "내이름은 럭키뚜키٩(๑❛ᴗ❛๑)۶",
+   "url": "https://blog.naver.com/tnwjd3473",
    "cats": [
-    "카페"
+    "다이어트 식단"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 2회 · 후기 말투 글 1개 · 최근 글 12-20",
+   "latest": [
+    {
+     "title": "[서초/강남 맛집] 프로티너 양재역점 내돈내산 솔직 후기. 양재역샐....",
+     "date": "2026-12-20",
+     "url": "https://blog.naver.com/tnwjd3473/224524012693"
+    }
+   ]
+  },
+  {
+   "id": "jang_dr",
+   "name": "jang_dr님의 블로그",
+   "url": "https://blog.naver.com/jang_dr",
+   "cats": [
+    "맛집"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-15",
+   "latest": [
+    {
+     "title": "안산 중앙동 정담한식뷔페｜'정성을 담은 한상' 그대로, 매일 바뀌....",
+     "date": "2026-12-15",
+     "url": "https://blog.naver.com/jang_dr/224517433716"
+    }
+   ]
+  },
+  {
+   "id": "l_ovemoment",
+   "name": "ㅤ",
+   "url": "https://blog.naver.com/l_ovemoment",
+   "cats": [
+    "맛집"
    ],
    "recent_posts": 1,
    "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-17",
    "latest": [
     {
-     "title": "강남 크리스마스 카페 연말 데이트 다녀온 라브리크 서울",
+     "title": "남양주맛집 남양주한식뷔페 청솔한식뷔페 다녀온 후기",
      "date": "2026-12-17",
-     "url": "https://blog.naver.com/nunu8129/224520398523"
+     "url": "https://blog.naver.com/l_ovemoment/224520315578"
     }
    ]
   },
   {
-   "id": "dobby__7",
-   "name": "도비",
-   "url": "https://blog.naver.com/dobby__7",
+   "id": "yjmm0511",
+   "name": "곤지",
+   "url": "https://blog.naver.com/yjmm0511",
    "cats": [
     "맛집"
    ],
    "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-22",
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-18",
    "latest": [
     {
-     "title": "서울숲 돈까스 맛집 정돈 다녀온 솔직 후기 : 돈까스에 누구보다 진....",
-     "date": "2026-12-22",
-     "url": "https://blog.naver.com/dobby__7/224526011348"
+     "title": "청주 육거리시장 8,900원 한식뷔페 삼십일미&삼삼오삼 솔직후기",
+     "date": "2026-12-18",
+     "url": "https://blog.naver.com/yjmm0511/224522030696"
     }
    ]
   },
   {
-   "id": "jinjinjw",
-   "name": "뚜벅뚜벅",
-   "url": "https://blog.naver.com/jinjinjw",
+   "id": "zmzm950129",
+   "name": "나는행복한사람ʕง•ᴥ•ʔง",
+   "url": "https://blog.naver.com/zmzm950129",
    "cats": [
     "맛집"
    ],
    "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-30",
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-16",
    "latest": [
     {
-     "title": "혜화역 맛집 정돈 본점 대학로 돈까스",
-     "date": "2026-11-30",
-     "url": "https://blog.naver.com/jinjinjw/224497258867"
+     "title": "울산 북구 매곡 한식뷔페｜신세계 K 뷔페 내돈내산 솔직 후기 (음식 ....",
+     "date": "2026-12-16",
+     "url": "https://blog.naver.com/zmzm950129/224518773890"
     }
    ]
   },
   {
-   "id": "sinleeta",
-   "name": "랑이로그",
-   "url": "https://blog.naver.com/sinleeta",
+   "id": "papapakikiki",
+   "name": "떠먹쌤",
+   "url": "https://blog.naver.com/papapakikiki",
    "cats": [
-    "컨텐츠 리뷰"
+    "제품 리뷰"
    ],
    "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-23",
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-21",
    "latest": [
     {
-     "title": "흑백요리사 정지선셰프 티엔미미 코스요리 딤섬 마라크림새우 솔직....",
-     "date": "2026-12-23",
-     "url": "https://blog.naver.com/sinleeta/224520525985"
+     "title": "해태 롤리폴리 밀크파르페맛, 사브레 뱅쇼맛, 펩시 제로 요거트맛 ....",
+     "date": "2026-12-21",
+     "url": "https://blog.naver.com/papapakikiki/224524599929"
     }
    ]
   },
   {
-   "id": "andj202",
-   "name": "리즈팝 매거진",
-   "url": "https://blog.naver.com/andj202",
+   "id": "lcy7247",
+   "name": "루리챙",
+   "url": "https://blog.naver.com/lcy7247",
    "cats": [
-    "컨텐츠 리뷰"
-   ],
-   "recent_posts": 2,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-19",
-   "latest": [
-    {
-     "title": "넷플릭스 드라마 '천천히 강렬하게' 파트2 본격 재미 시작됐다..시대....",
-     "date": "2026-12-19",
-     "url": "https://blog.naver.com/andj202/224522790975"
-    },
-    {
-     "title": "넷플릭스 드라마 천천히 강렬하게 송혜교 공유 연기 변신은 좋았는....",
-     "date": "2026-12-14",
-     "url": "https://blog.naver.com/andj202/224516278751"
-    }
-   ]
-  },
-  {
-   "id": "psychiatry27",
-   "name": "먹돌이의 먹슐랭가이드",
-   "url": "https://blog.naver.com/psychiatry27",
-   "cats": [
-    "맛집"
-   ],
-   "recent_posts": 2,
-   "why": "검색 상위(10위 안) 0회 · 후기 말투 글 2개 · 최근 글 12-13",
-   "latest": [
-    {
-     "title": "남부터미널 맛집 시골집｜제육쌈밥 13,000원, 혼밥도 되는 쌈채소 푸....",
-     "date": "2026-12-13",
-     "url": "https://blog.naver.com/psychiatry27/224514440511"
-    },
-    {
-     "title": "인천공항2터미널맛집 도선 T2 LS점 바지락칼제비 반상, A입국장 앞 혼....",
-     "date": "2026-11-30",
-     "url": "https://blog.naver.com/psychiatry27/224498452530"
-    }
-   ]
-  },
-  {
-   "id": "nanjangs-",
-   "name": "박난장자매",
-   "url": "https://blog.naver.com/nanjangs-",
-   "cats": [
-    "다이어트 식단"
+    "제품 리뷰"
    ],
    "recent_posts": 1,
    "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-20",
    "latest": [
     {
-     "title": "내돈내산)올리브영 단백질쉐이크 솔직후기/추천 (딜라이트프로젝트....",
+     "title": "[필립스 / 믹서기] 데일리핸드블렌더3000 화이트 내돈내산 신혼부부 ....",
      "date": "2026-12-20",
-     "url": "https://blog.naver.com/nanjangs-/224523365750"
+     "url": "https://blog.naver.com/lcy7247/224523637315"
     }
    ]
   },
   {
-   "id": "sizegympt",
-   "name": "사이즈짐 헬스 & PT",
-   "url": "https://blog.naver.com/sizegympt",
+   "id": "rlatpal0803",
+   "name": "먹고 뛰고 잠실",
+   "url": "https://blog.naver.com/rlatpal0803",
    "cats": [
-    "다이어트 식단"
+    "맛집"
    ],
    "recent_posts": 1,
-   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 11-25",
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-16",
    "latest": [
     {
-     "title": "내돈내산, 다이어트 닭가슴살 추천ㅣ한끼통살 그릴드 닭가슴살 후....",
-     "date": "2026-11-25",
-     "url": "https://blog.naver.com/sizegympt/224491342419"
+     "title": "시청역 곱창전골 맛집 한성식당 메뉴 가격 솔직 후기",
+     "date": "2026-12-16",
+     "url": "https://blog.naver.com/rlatpal0803/224518704079"
+    }
+   ]
+  },
+  {
+   "id": "chorong2431",
+   "name": "먹어보는 편. 써보는 편",
+   "url": "https://blog.naver.com/chorong2431",
+   "cats": [
+    "맛집"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-15",
+   "latest": [
+    {
+     "title": "대전 오류동 맛집 곱창명가, 11시 반부터 낮술 되는 서대전역 곱창 (....",
+     "date": "2026-12-15",
+     "url": "https://blog.naver.com/chorong2431/224517701429"
+    }
+   ]
+  },
+  {
+   "id": "illlilillii",
+   "name": "메로가 간다",
+   "url": "https://blog.naver.com/illlilillii",
+   "cats": [
+    "맛집"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-13",
+   "latest": [
+    {
+     "title": "대전 정림동 맛집 구들마루 본점 내돈내산 대전 곱창전골 맛집 현지....",
+     "date": "2026-12-13",
+     "url": "https://blog.naver.com/illlilillii/224514194715"
+    }
+   ]
+  },
+  {
+   "id": "yewls681",
+   "name": "무적 리뷰로그(ᐢ⑅•ᴗ•⑅ᐢ)",
+   "url": "https://blog.naver.com/yewls681",
+   "cats": [
+    "맛집"
+   ],
+   "recent_posts": 1,
+   "why": "검색 상위(10위 안) 1회 · 후기 말투 글 1개 · 최근 글 12-18",
+   "latest": [
+    {
+     "title": "[부천오정동맛집] 베트남쌀국수PHO, 베트남 다녀와도 여기가 제일 맛....",
+     "date": "2026-12-18",
+     "url": "https://blog.naver.com/yewls681/224515224913"
     }
    ]
   }
